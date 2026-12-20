@@ -1,35 +1,55 @@
-# Optional: reproduce or verify the research
+# Running RiverBank AI
 
-These instructions are for anyone who wishes to run the code. They are not required for viewing the portfolio or citing its recorded research results. No new GPU run is claimed.
+## Local checks
 
-## Choose the objective
-
-- **Qualitative demonstration**: use `06_NOTEBOOK/SNUNET_QUICK_INFERENCE.ipynb` and the three approved example pairs (no complete dataset needed).
-- **New evaluation on the available original data**: use `06_NOTEBOOK/KAGGLE_REPRODUCE_RIVERBANK_V3.ipynb`. It verifies raw hashes and builds a separate variant; it never replaces the recorded scores.
-- **Historical canonical V3 reproduction**: requires the original canonical raster/mask provenance and a strict build that matches the recorded bank-zone, IDs, class histograms and train statistics. The supplied original inputs fail that contract. Do not bypass this by forcing IDs.
-- **Refined/V5 evaluation**: use the corresponding notebooks. V3/V5 comparison hashes the same test raster set for both models; Refined compares two checkpoints on the same refined test set.
-
-## Kaggle steps
-
-1. Create a fresh private Kaggle notebook with T4 GPU and Internet enabled. Attach the extracted source package and original model assets as private datasets (or use a writable source checkout).
-2. Attach the authorized Original/Refined Kaggle version. Edit only the exact `SOURCE_INPUT`, `ASSET_DIR` and dataset path settings in the notebook. Keep the names and files inside ZIPs unchanged.
-3. Run the setup. It installs the recorded Python 3.10/PyTorch 2.1.2+cu118/Open-CD v1.1.0 environment and saves the actual upstream Git commit. No original commit hash is available. Use a fresh work directory/session rather than deleting an existing environment.
-4. Run the raw-data audit and build. For an exact historical dataset, omit `--allow-variant`; do not change source masks or thresholds. For the known current data use the explicit variant option and retain `DATASET_IDENTITY.json`.
-5. Run the saved-weight evaluation and/or quick inference, then download outputs, logs and data identity. Each run writes a new directory and refuses an existing output.
-
-## CLI for the available original dataset
+The [viewer](../demo/README.md) reads the figures and metrics stored in this repository. The [test suite](verification_status.md) uses local files and synthetic rasters. Both work independently of the Kaggle datasets and model weights.
 
 ```bash
-# Run in a writable source checkout on Kaggle; set exact paths first.
-bash 02_ENVIRONMENT/setup_kaggle_exact.sh
-PY=/kaggle/working/miniforge3/envs/opencd310/bin/python
-"$PY" 03_DATA_PROTOCOL/audit_raw_dataset.py --annual-dir "$ANNUAL_DIR" --label-dir "$LABEL_DIR" --manifest 03_DATA_PROTOCOL/manifests/original_2019_2026.json --output /kaggle/working/raw_audit.json
-"$PY" 03_DATA_PROTOCOL/prepare_dataset_strict.py --annual-dir "$ANNUAL_DIR" --label-dir "$LABEL_DIR" --python "$PY" --output-root /kaggle/working/RiverBank-Original-Verified --allow-variant
-"$PY" 04_RUN/evaluate_saved_models.py --experiment v3 --models snunet --data-root /kaggle/working/RiverBank-Original-Verified --archive-dir "$ASSET_DIR" --output /kaggle/working/new_snunet_evaluation
+python -m pip install -r requirements-tools.txt
+python -m unittest discover -s tests -v
+python -m pip install -r demo/requirements-ui.txt
+streamlit run demo/view_results.py
 ```
 
-Set `ANNUAL_DIR`, `LABEL_DIR`, `ASSET_DIR` before use. For a genuinely matching canonical dataset, run `04_RUN/test_official_checkpoints.py --data-root <canonical-root> --archive-dir <original-ZIP-directory>` after strict verification. Its outputs compare to the historical registry. Do not run `train_all.sh` merely to show the portfolio.
+## Evaluating a checkpoint
 
-## Evidence to keep
+Inference requires the matching [checkpoint archive](../05_RELEASES/README.md) and input files. The repository includes the manifests and configurations. The datasets and weights are stored separately.
 
-Record raw audit hashes, prepared dataset identity, environment lock, resolved Git commit, checkpoint hashes, test dataset digest, test logs and PNG outputs. Do not copy numerical results from a different dataset into historical V3. Neither the GPU workflow nor Streamlit deployment was executed in this packaging environment.
+| Task | Notebook |
+|---|---|
+| Check the annual composites and masks | [Data audit](../06_NOTEBOOK/DATA_AUDIT_AND_PACKAGING.ipynb) |
+| Prepare V3 inputs and check the split | [V3 dataset and evaluation](../06_NOTEBOOK/KAGGLE_REPRODUCE_RIVERBANK_V3.ipynb) |
+| Inspect three example pairs | [Quick inference](../06_NOTEBOOK/SNUNET_QUICK_INFERENCE.ipynb) |
+| Compare two SNUNet-CD checkpoints on Refined | [Refined evaluation](../06_NOTEBOOK/SNUNET_REFINED_VERIFY.ipynb) |
+| Evaluate V3 and V5 on identical files | [Paired comparison](../06_NOTEBOOK/SNUNET_V5_FAIR_COMPARISON.ipynb) |
+| Inspect predictions and computational cost | [Model analysis](../06_NOTEBOOK/MODEL_COMPARISON_AND_ANALYSIS.ipynb) |
+
+Use a fresh Kaggle GPU session with Internet access and a writable copy of this repository. Attach the relevant raster directories and trusted archives. Set the paths in the selected notebook before running it. The [environment setup](../02_ENVIRONMENT/setup_kaggle_exact.sh) targets Python 3.10, PyTorch 2.1.2 with CUDA 11.8 and Open-CD 1.1.0. The original upstream commit is unknown. Record the revision used for any new run.
+
+## Checking the original V3 split
+
+Set `ANNUAL_DIR` and `LABEL_DIR` to the input directories. Run from the repository root with a new output path.
+
+```bash
+bash 02_ENVIRONMENT/setup_kaggle_exact.sh
+PY=/kaggle/working/miniforge3/envs/opencd310/bin/python
+"$PY" 03_DATA_PROTOCOL/audit_raw_dataset.py \
+  --annual-dir "$ANNUAL_DIR" --label-dir "$LABEL_DIR" \
+  --manifest 03_DATA_PROTOCOL/manifests/original_2019_2026.json \
+  --output /kaggle/working/raw_audit.json
+"$PY" 03_DATA_PROTOCOL/prepare_dataset_strict.py \
+  --annual-dir "$ANNUAL_DIR" --label-dir "$LABEL_DIR" --python "$PY" \
+  --output-root /kaggle/working/RiverBank-V3
+```
+
+The [available rasters](dataset.md) produce a different bank mask and 78 fewer patch IDs. The strict build stops at this mismatch and writes `CANONICAL_MISMATCH.json`. For separate qualitative analysis, use a fresh output path with `--allow-variant`. Retain the resulting dataset identity and keep the outputs separate from the benchmark.
+
+If the strict checks pass, set `ASSET_DIR` to the folder containing the original model archives and run the [checkpoint evaluator](../04_RUN/evaluate_saved_models.py).
+
+```bash
+"$PY" 04_RUN/evaluate_saved_models.py --experiment v3 --models snunet \
+  --data-root /kaggle/working/RiverBank-V3 --archive-dir "$ASSET_DIR" \
+  --output /kaggle/working/new_snunet_evaluation
+```
+
+Keep the raw audit, `DATASET_IDENTITY.json`, environment versions, archive hashes and `evaluation.json` together. The evaluator records a digest of the test IDs, image pairs and masks.

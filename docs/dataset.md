@@ -1,46 +1,40 @@
-# Dataset and lineage
+# Data and split design
 
-## Inputs
+## From annual images to patches
 
-The original upload notebook identifies `halcch/vmd-riverbank-s2-no-2018-2019` (from `datav2` on Drive). Eight annual Sentinel-2 composite rasters (2019–2026) and seven consecutive-year pseudo-label rasters were supplied independently. All 15 match the supplied original SHA-256 manifest. The six source channels are Blue, Green, Red, NIR, SWIR1, SWIR2, with EPSG:32648, 10 m pixels, width 4683 and height 5324. The five-band model discards Blue; reflectance is multiplied by 0.0001. Raw labels 0 (land) and 1 (water) become 0 (stable), 2 becomes 1 (erosion), 3 becomes 2 (deposition), 255 remains ignore. Nonfinite and nodata pixels must not become stable.
+Eight annual Sentinel-2 composites cover 2019–2026. Seven raster masks describe consecutive year pairs. The 2018 image had insufficient coverage, so the 2018–2019 pair was excluded. The rasters share a 4,683 × 5,324 grid in EPSG:32648 with 10 m pixels.
 
-The [sanitized original manifest](../03_DATA_PROTOCOL/manifests/original_2019_2026.json) retains sizes and exact hashes, not private Drive paths. Actual raw files are kept on the owner account; they are not distributed in this repository.
+The [data preparation workflow](../data_pipeline/README.md) produced the annual imagery and pseudo-labels. The [Open-CD builder](../01_FINAL_SOURCE/tools/build_opencd_dataset.py) cuts paired patches directly from those rasters. The V3 model inputs use Sentinel-2 only. The separate Sentinel-1 experiments and exported patch lists in the Colab references are outside this input pipeline.
 
-The refined upload notebook identifies `halcch/vmd-riverbank-s2-refined-v1`, covering the `data_tinhchinh` research folder. The recorded Refined training notebook explicitly selected `vmd_riverbank_data/composite_s2__cfg_b4b5dad7_tiled` and `vmd_riverbank_pseudo_label_rasters_s2` under that dataset. Capture the exact Kaggle version and file hashes before a new run. See [selection plan](../03_DATA_PROTOCOL/manifests/refined_selection_plan.json). The complete refined rasters and the `vrb_infra` dependency were not available to this packaging environment. The data can remain private.
+For each date the builder drops Blue, keeps Green, Red, NIR, SWIR1 and SWIR2, and scales reflectance by 0.0001. Water masks derived from MNDWI and Otsu thresholding define the following targets.
 
-## Two layers of dataset engineering
+| Raw label | Meaning | Model target |
+|---|---|---|
+| 0 or 1 | Stable land or water | 0 |
+| 2 | Land to water (erosion) | 1 |
+| 3 | Water to land (deposition) | 2 |
+| 255, invalid observation or outside the analysis mask | Excluded from loss and metrics | 255 |
 
-The Colab research pipeline produces annual composites, labels, QA tables, optional augmented patches and additional research data. The actual Deep Learning pipeline independently rebuilds five-band 256 × 256 Open-CD patches from annual composites and pseudo-label rasters. It does not directly consume the research pipeline's `FINAL_READY` patch CSVs or fused Sentinel-1/2 patches. The original code includes optional reach-level and early-warning research outside the personal portfolio scope. Classical ML is excluded from the owner's claimed contribution.
+## Temporal split
 
-## Temporal evaluation
+| Split | Annual pairs | V3 patches | Patches in the rebuild |
+|---|---|---:|---:|
+| Training | 2019–2020, 2020–2021 | 1,050 | 1,002 |
+| Validation | 2022–2023 | 134 | 124 |
+| Test | 2024–2025, 2025–2026 | 268 | 248 |
 
-| Split | Calendar pairs |
-|---|---|
-| Train | 2019–2020, 2020–2021 |
-| Excluded | 2021–2022 |
-| Validation | 2022–2023 |
-| Excluded | 2023–2024 |
-| Test | 2024–2025, 2025–2026 |
+Omitting 2021–2022 and 2023–2024 keeps calendar years disjoint. The same river reaches can appear across splits. The 2026 label does not establish a full year of observations.
 
-Normalization and bank-zone construction use train data only. Train stride is 128, evaluation stride is 256, minimum valid ratio is 0.75, and minimum analysis coverage is 0.05. The historical V3 split has 1,050 / 134 / 268 patches, and the 1,600 balanced training entries are a resampled list, not independent images. There is no calendar-year overlap between splits; spatial overlap across years may remain.
+The [bank mask](../01_FINAL_SOURCE/tools/build_train_only_bank_zone.py) uses water boundaries from the training period with 30 pixels of dilation. Training pixels alone determine normalization. Patches are 256 × 256 with strides of 128 during training and 256 during evaluation. Each patch needs at least 75% valid pixels and 5% analysis coverage.
 
-## Data filtering and local raw-data audit
+The [balanced training list](../03_DATA_PROTOCOL/canonical_splits/train_v3_balanced.txt) contains 1,600 entries sampled from 756 distinct IDs. The larger training pool contains 1,050 unique patches.
 
-The research report (sections 4.1.2–4.1.4, printed pages 31–37) documents exclusion of the low-quality 2018 composite / 2018–2019 pair, patch screening, and changes to the analysis-mask logic in the expanded pipeline. Section 4.5 distinguishes the historical 268-patch V3 benchmark from the 248-patch Refined comparison. These choices explain why multiple research data versions exist, but the report does not give the two bank-zone pixel counts or establish the precise cause of the remaining canonical discrepancy.
+## Why the rebuilt split differs
 
-| Contract | Historical V3 | Available original rebuild |
-|---|---:|---:|
-| Bank-zone pixels | 3,931,686 | 3,845,672 |
-| Train | 1,050 | 1,002 |
-| Validation | 134 | 124 |
-| Test | 268 | 248 |
+The 15 original files matched the [upload manifest](../03_DATA_PROTOCOL/manifests/original_2019_2026.json) by size and SHA-256. Rebuilding the bank mask yielded 3,845,672 pixels, compared with 3,931,686 in the original V3 protocol. The rebuilt mask matches the saved V5 mask pixel for pixel. The cause of the difference from V3 remains unresolved.
 
-Using the unchanged original bank-zone functions (30-pixel dilation) and patch acceptance/remap logic, we scanned the 15 supplied raw rasters. The rebuilt bank-zone matches the saved V5 mask **pixel-for-pixel**. Exactly 48 training, 10 validation and 20 test IDs are missing relative to the V3 canonical lists; there are no extra IDs. This matches the 78-ID difference described in the V5 notebook. The original training raster/mask history needed to explain why the historical V3 bank-zone differs is not available. Do not force IDs or adjust thresholds just to reproduce counts.
+The [audit](../03_DATA_PROTOCOL/dataset_verification/original_raw_verification.json) found 48 missing training IDs, 10 validation IDs and 20 test IDs, with no extra IDs. The original V5 run regenerated these 78 patches. Identical filenames alone cannot establish identical evaluation pixels.
 
-The available original rebuild also matches the stored Refined split counts, class histograms for all three splits, train valid counts and train mean/std (numeric tolerance 1e-8 relative). This does not prove per-pixel identity of the Refined images; direct refined-raster comparison remains pending. It also means the recorded Refined gain cannot be attributed uniquely to imagery refinement, Copy-Paste or Sentinel-1.
+The rebuild matches the Refined split sizes, class counts and training normalization statistics. The full Refined rasters were unavailable for a direct comparison. The [Refined file selection record](../03_DATA_PROTOCOL/manifests/refined_selection_plan.json) identifies the directories used for training.
 
-See the [machine-readable audit](../03_DATA_PROTOCOL/dataset_verification/original_raw_verification.json) and observed split lists. The historical benchmark is preserved as recorded, not newly reproduced.
-
-## Access and limitations
-
-Pseudo-labels are derived from MNDWI/Otsu and shoreline processing, not exhaustive independent field truth. The original and refined data can remain on private Kaggle datasets. The three local example pairs in the separate asset package are from the available original rebuild and are not a benchmark; publish only with permission. Confirm the original data version, 2026 acquisition dates, collaborator rights, license terms and any external imagery/annotations before release.
+For a new evaluation, record the dataset version and input hashes. Keep results from a different mask separate from the V3 benchmark. See [reproduction steps](reproducibility.md).

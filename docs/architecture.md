@@ -1,23 +1,29 @@
-# Architecture and learning design
+# Learning the direction of riverbank change
 
-## V3 benchmark
+Each sample contains two aligned 256 × 256 images with five bands per date. The [six Open-CD configurations](../01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/) predict stable areas, erosion and deposition. FC-EF concatenates the two dates into ten input channels. SNUNet-CD processes the images through a shared encoder.
 
-The six established architectures are adapted through the unchanged Open-CD overlay and frozen configs. Inputs are pairs of five-band reflectance patches; the three output classes are stable, erosion and deposition. `01_FINAL_SOURCE/overlay/riverbank_opencd/` registers the custom dataset, loading/transforms, model adaptations and metrics. The six configs in `01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/` are the primary source of actual hyperparameters.
+## Temporal augmentation
 
-Direction-aware augmentation swaps time A and B and also swaps erosion and deposition labels; stable and ignore remain unchanged. The hierarchical loss combines multiclass focal loss (0.35), binary change Tversky loss (0.40) and directional cross-entropy (0.25) on valid change pixels. The selection metric combines 0.5 × binary change F1 and 0.5 × the harmonic mean of erosion and deposition F1. The direction metric penalizes confusing erosion with deposition even when binary change detection is correct.
+A land-to-water transition becomes water-to-land when the dates are reversed. [RandomTemporalSwapPair](../01_FINAL_SOURCE/overlay/riverbank_opencd/v3_extensions.py) exchanges the two observations with probability 0.5 and swaps the erosion and deposition labels. Stable and ignored pixels keep their labels.
 
-## Experimental V5
+## V3 objective
 
-See the original implementation in `experiments/snunet_v5/01_MODEL_AND_CONFIG/riverbank_opencd/riverbank_snunet_best.py`.
+| Component | Weight | Role |
+|---|---:|---|
+| Multiclass focal loss | 0.35 | Classify valid pixels into the three classes. |
+| Binary Tversky loss | 0.40 | Separate changed pixels from stable areas. |
+| Directional cross-entropy | 0.25 | Distinguish erosion from deposition on changed target pixels. |
 
-```mermaid
-flowchart TD
-  A[Five-band A and B] --> B[Spectral feature stems]
-  B --> C[Multilevel temporal feature interaction]
-  C --> D[Context and dynamic scale fusion]
-  D --> E[Directional segmentation heads]
-  E --> F[Three-class prediction]
-  E --> G[Auxiliary and edge-guided learning during training]
-```
+The [training configuration](../01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/snunet_v3b_precision_balanced.py) specifies the loss coefficients. Invalid pixels are excluded from all three terms.
 
-The diagram is conceptual; the source and saved configs are authoritative for tensor dimensions, module ordering and exact hyperparameters. V5 is an experimental extension, not a proven overall improvement on the historical benchmark.
+## Selecting a checkpoint
+
+A prediction of erosion on a deposition pixel counts as a correct binary change and an incorrect direction. To capture both, the [selection metric](../01_FINAL_SOURCE/overlay/riverbank_opencd/v3_extensions.py) averages binary change F1 and the harmonic mean of erosion and deposition F1. A weak score in either direction lowers the harmonic mean.
+
+Validation determines the checkpoint for each model. The selected checkpoint is then evaluated on held-out test years. See the [full protocol](../01_FINAL_SOURCE/RESEARCH_PROTOCOL.md).
+
+## SNUNet V5
+
+The [V5 backbone](../experiments/snunet_v5/01_MODEL_AND_CONFIG/riverbank_opencd/riverbank_snunet_best.py) reconstructs reflectance from normalized bands and computes NDVI, MNDWI, NDMI and NBR. It combines index features with the five bands, compares the two dates at multiple resolutions and fuses decoder features with an edge gate. Auxiliary heads provide supervision during training.
+
+The [V5 results](../experiments/snunet_v5/README.md) include a change in the evaluation mask as well as a change in architecture.

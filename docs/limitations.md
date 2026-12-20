@@ -1,10 +1,11 @@
-# Limitations and responsible use
+# Interpreting the results
 
-- Label quality: water-boundary pseudo-labels may encode seasonal water levels, registration error, clouds, mixed pixels and label-generation biases. The reported F1 scores are not field-verified accuracy.
-- Generalization: temporal holdout reduces annual overlap but does not establish spatial independence or cross-region robustness. A spatial holdout and independent reference annotations are needed.
-- Experiment design: the archived benchmark uses one seed (42), different batch sizes for different architectures and a shared epoch budget, not equal compute. Report multiple seeds and efficiency metrics in later studies.
-- Scope: detection between two observed dates is retrospective. Reach-level aggregation and 1–3 year forecasting require a separate future-target dataset, temporal cutoff and prospective evaluation. This project is not an operational warning tool.
-- V5 and refined data: do not combine metrics from different masks or test protocols in a single ranking. See [experiments](../experiments/README.md).
-- Publication: actual input data, release rights, individual contributions and external access still need owner confirmation. The demo code requires GPU/environment validation before deployment.
+**What do the labels measure?** A land-to-water transition is labeled as erosion and a water-to-land transition as deposition. Seasonal water levels, cloud contamination, image registration and mixed pixels can affect the inferred boundary. Independent field observations would be needed to quantify physical bank movement.
 
-- Data identity: the available original raw files match their upload manifest but not the canonical historical V3 derived contract. See [dataset audit](dataset.md). Full Refined raster equality and new GPU evaluation are pending.
+**Where might performance differ?** The year split tests later observations of the same region. A geographic holdout would test transfer to other river reaches. The acquisition window for the 2026 composite also needs to be documented before treating it as a full calendar year.
+
+**How stable is the ranking?** Each V3 model trained for 100 epochs with seed 42. Batch sizes differed, so the number of optimizer steps varied. The results describe those runs. Repeated seeds would help estimate training variability.
+
+**Which comparisons are valid?** Both Refined checkpoints used the same 248 test patches. The original V3 and V5 bank masks differed. A controlled comparison needs both checkpoints evaluated on the same rasters, masks and valid pixels. See the [data audit](dataset.md).
+
+**Can this predict future erosion?** The model requires observations from both dates. Forecasting would require a prediction date, a future target and evaluation using only inputs available by that date.

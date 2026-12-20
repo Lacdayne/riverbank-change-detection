@@ -1,25 +1,30 @@
-# Verification status — research portfolio
+# Experiment records and reproducibility
 
-## Actually executed locally
+## Kaggle experiments
 
-- 15/15 original annual/pseudo-label GeoTIFFs matched the original SHA-256 and size manifest; raw audit script also executed successfully against the actual inputs.
-- 44 protected files checked byte-for-byte against the source archives (V3 core model overlay and configs, registry, builder/QA/stats, split contract and statistics, V5 original model/config source, Refined configs).
-- Rebuilt the train-only bank-zone in memory using the original functions: 3,845,672 pixels, pixel-identical to the saved V5 mask.
-- Scanned original raw raster windows with the original patch acceptance and label remap logic. Observed 1,002/124/248 patches; 78 canonical IDs absent (48/10/20), no extra IDs.
-- Recomputed the train statistics using original float32 scaling and pooled valid A/B pixels. Observed class histograms and mean/std match the recorded Refined aggregates; no direct refined raster equality is claimed.
-- Prepared three actual held-out five-band GeoTIFF examples, reference masks, and provenance. No predictions were generated here.
-- Eight original release archives inspected with ZIP CRC checks; individual SHA-256 recorded. Six V3 releases match the existing original asset manifest. No model weights were changed.
-- Restored genuine figures from the report/recovery assets and recorded Refined notebook image outputs; source provenance documented.
-- 20/20 lightweight tests passed locally on Python 3.13 and CPU PyTorch. The test suite includes synthetic pipeline integration and math tests from original class bodies with minimal registry stand-ins. This does not verify Open-CD runtime integration.
-- Stored V3 tables/log cross-checks pass the package contract tests (600 validation entries, five model test logs; BIT held-out log unavailable in the supplied original release).
+| Experiment | Evidence | Scope |
+|---|---|---|
+| V3 benchmark | [Training history](../results/tables/validation_curves.csv) and [test scores](../results/tables/benchmark_overall.csv) | Six models, 100 epochs each, one seed. Validation selected the checkpoints. Five test logs agree with the registry to rounding precision. BIT's test log is unavailable. |
+| SNUNet-CD Refined | [Checkpoint metrics](../experiments/refined_dataset/comparison_metrics.json) and [predictions](../results/refined/Figure_4_10_snunet_refined_qualitative_predictions.png) | The original and retrained checkpoints were tested on the same 248 patches. The epoch 84 inference run processed all 248 patches. |
+| SNUNet V5 | [Test metrics](../experiments/snunet_v5/metrics.csv) and [training reference](../experiments/snunet_v5/RESEARCH_TRAINING_REFERENCE.ipynb) | After 100 epochs, the epoch 91 checkpoint was evaluated on 268 patches overall, including 134 for 2025–2026. Rebuilding 78 patch IDs across the three splits affected comparability with V3. |
 
-## Not completed or not established
+The Kaggle runs included smoke tests, checkpoint loading and inference. The notebooks in this repository omit cell outputs. The tables and figures above come from the original experiments.
 
-- The actual canonical V3 dataset is still not reproduced. The current original data are verified against their upload manifest, not the historical V3 derived data contract. No mask/threshold/patch ID was altered to hide this.
-- The full Refined rasters and original `vrb_infra` dependency were not available. Refined file hash matching and GEE/Colab end-to-end execution remain pending.
-- Local runtime has CPU PyTorch but no recorded Open-CD/MMEngine/CUDA stack. No checkpoint was deserialized or executed; no fresh real model predictions, same-test comparison, GPU benchmark or Streamlit deployment has been tested. New GPU workflows are implementation candidates for verification.
-- The earlier analysis notebook's saved image-dependent outputs were excluded from valid public evidence because 2019/2026 selected 2021 imagery. Corrected analysis source still needs a fresh run.
-- No remote GitHub, Kaggle publication, Hugging Face model or CI run was performed. The dataset versions, attribution, collaboration rights, licenses and permissions must be confirmed by the owner.
-- The original report contains personal information; it is not included in the public source package. Historical code snapshots may require further owner review before publication.
+A separate six-model analysis run used a 2021 image for both 2019 and 2026. Its image-dependent results are excluded. See [analysis notes](../analysis/README.md).
 
-This is the final packaged research portfolio for reviewing recorded academic work. New GPU inference, exact historical reproduction and deployment are optional follow-up investigations, not publication requirements for a clearly labelled research portfolio. Owner approval and permission for public sharing remain necessary.
+## What can be checked locally
+
+The [tests](../tests/) cover label mapping, calendar splits, synthetic GeoTIFF preparation, model metadata and metric calculations. Three tests use PyTorch and skip when it is unavailable. They exercise class logic with minimal replacements for the OpenMMLab registry.
+
+```bash
+python -m pip install -r requirements-tools.txt
+python -m unittest discover -s tests -v
+```
+
+The [original packaging check](local_validation.json) records 20 passing tests. Its GPU and publication fields describe that local check only. [GitHub Actions](https://github.com/Lacdayne/riverbank-change-detection/actions) runs the lightweight suite separately.
+
+## Reproducing the results
+
+All 15 original rasters matched their upload manifest. The [rebuild](dataset.md) produced a different bank mask and 248 test patches, compared with 268 in V3. Exact V3 reconstruction and a file-by-file comparison of the Refined rasters remain open.
+
+The [source manifest](frozen_source_sha256.json) covers 44 model, configuration and data preparation files. The [asset manifest](../05_RELEASES/all_assets_sha256.json) lists eight external archives. A fresh [GPU evaluation](reproducibility.md) requires the corresponding data and weights.

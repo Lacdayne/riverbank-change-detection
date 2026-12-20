@@ -1,7 +1,13 @@
-# Qualitative and model analysis
+# Model analysis
 
-The three supported scripts are recovered from the runtime archive and the original model-analysis notebook. Patches are limited to explicit paths, exact best checkpoint names, refusal to overwrite, corrected NIR/Red/Green display (excluding nodata) and reference pseudo-label terminology. The original model math remains unchanged. The old analysis notebook selected 2021 images for 2019 and 2026; its stored predictions and image-dependent analysis must not be represented as valid benchmark evidence.
+The [analysis notebook](../06_NOTEBOOK/MODEL_COMPARISON_AND_ANALYSIS.ipynb) and [runner](run_analysis.py) select input rasters by exact year and check the model archives. The scripts under `historical/` preserve the earlier workflow.
 
-Run via [analysis notebook](../06_NOTEBOOK/MODEL_COMPARISON_AND_ANALYSIS.ipynb) or `run_analysis.py`. It checks release archive hashes and requires explicit prepared data identity. Use `--allow-variant` for the known available raw-data rebuild; all new output is separate from historical V3. The efficiency script juxtaposes **historical** selection scores with measured compute usage; it does not measure the scores again. Exact recovery and plotting integration still require execution in the recorded Open-CD environment.
+An earlier run selected the 2021 image for both 2019 and 2026. Its predictions and image-dependent diagnostics are excluded from the reported evidence. The corrected workflow still needs a GPU run with verified inputs.
 
-`historical/` contains the earlier original tools for source reference only. They are not the supported execution route.
+| Script | Output |
+|---|---|
+| [Export predictions](export_all_models_sequential.py) | Masks and false-color previews for six models |
+| [Inspect SNUNet-CD](analyze_snunet_publication.py) | Directional errors and sensitivity analyses |
+| [Compare computational cost](analyze_all_models_efficiency.py) | Runtime and memory measurements alongside existing benchmark scores |
+
+The efficiency analysis reads the saved selection scores. It measures computational cost separately. See [dataset identity](../docs/dataset.md) before interpreting a new run.
