@@ -1,0 +1,486 @@
+{
+  "bundle": "RIVERBANK_OPENCD_REPRODUCIBILITY_FINAL",
+  "file_count": 96,
+  "files": [
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/CHECKSUMS.sha256",
+      "size_bytes": 2591,
+      "sha256": "817997113043d284f7d32f68d19ddfb930da72655bf9e712b0d9b2932b181168"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/CITATION.bib",
+      "size_bytes": 1851,
+      "sha256": "719464895ded0ef53d5ec2a289dfc8823961073856f1956b779e02c70cdaa865"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/MODEL_PROVENANCE.csv",
+      "size_bytes": 2175,
+      "sha256": "e0921aa9d6b623b07e7fb4e730a650664e3f914a0ab6eb8dc11c6fd6c508bb60"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/PAIR_SPLIT_DEFAULT.json",
+      "size_bytes": 186,
+      "sha256": "3ffd69de1a54e0c00c787a15479935b15270c38ed02a80b8cc5da7bff6824d71"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/PAIR_SPLIT_NO_2018_2019.json",
+      "size_bytes": 164,
+      "sha256": "ffd9d00a791e0cdb858bc322e12948656e5f06ae961078ef322a9a47c97268fa"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/README_VI.md",
+      "size_bytes": 6886,
+      "sha256": "adddae76b2a2b1667fab66941f4f603f349f65f3385518cb7ad02b5e0e1b8d7a"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/RESEARCH_PROTOCOL.md",
+      "size_bytes": 2950,
+      "sha256": "5e5cf3801bc9efa8397cbe721edc042a073d38bc4bc89fc75f0590d1ecbe71dd"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/START_HERE.txt",
+      "size_bytes": 604,
+      "sha256": "24e6df70d3e3aa90a8e9881550759dc35c9d3f7bf8a286db558994b2ee427ba9"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/START_HERE_NO2018.txt",
+      "size_bytes": 400,
+      "sha256": "00a0c62e85f8c2c2d058c723fe77dbcce742dca4d22d65d5d3f3e3657875d6b3"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/TEST_REPORT.md",
+      "size_bytes": 1182,
+      "sha256": "4c4ebf951499f84ac5d365989e459aa06c886ebd50978a6b90979ff99af38424"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 822,
+      "sha256": "32ab58e3cbd3456f7a831e9e1edccf828d9768046fce07396bfd70e9919fa614"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/notebooks/KAGGLE_OpenCD_VMD_RiverBank.ipynb",
+      "size_bytes": 7132,
+      "sha256": "cc9912e0c68eca0ea06a19bb5bc4603d8270213eea453dd7ef7b66b463c492cf"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/notebooks/KAGGLE_OpenCD_VMD_RiverBank_NO2018.ipynb",
+      "size_bytes": 8203,
+      "sha256": "9d0fdec1a5b6b9209207984306e1d1651f2044b3ef25cbad585ec67208a707eb"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/official_changeformer/README_VI.md",
+      "size_bytes": 1352,
+      "sha256": "023e61a3c3421ec0d0478f393fed20161d7112b58d97d6fe02ce0c4f7a117e41"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/projects/vmd_riverbank/configs/README.md",
+      "size_bytes": 204,
+      "sha256": "5e389f85b6d40d65712b2abeddf030b2ca272ba139031d6c87295e8ec6f07d0b"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/riverbank_opencd/__init__.py",
+      "size_bytes": 415,
+      "sha256": "47861757b867b7ef992e7aa20cf9b7ddc7c7e72b57fbc524400623b9ab0c1835"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/riverbank_opencd/datasets.py",
+      "size_bytes": 775,
+      "sha256": "e77528ab480a5d11838bab32232f3ae49eeedcf6b20c7f55ba8526b538d3efed"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/riverbank_opencd/metrics.py",
+      "size_bytes": 3520,
+      "sha256": "e7c217ae2aa692f63104025ac5ba0873660474d12466e85e74a3cc65047d4091"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/riverbank_opencd/models.py",
+      "size_bytes": 3324,
+      "sha256": "e8d2d89a3a19e1513962e85aa263b9efe35eae4a0b7e10e704a604c1fb0f34b6"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/overlay/riverbank_opencd/transforms.py",
+      "size_bytes": 6849,
+      "sha256": "d864740f4e77b9bf86b8c1345bb079bfd93c2260e5940d77a983e41736589b38"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/requirements_data.txt",
+      "size_bytes": 38,
+      "sha256": "7ca0b19970a91bea6bbaf867a9a4ed1e49dcb1aed5924791ff071aeacfef741e"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/setup_opencd_kaggle.sh",
+      "size_bytes": 1879,
+      "sha256": "6f13c556fbd301d19656b1eae29ef171b95fd7b5640a2e9cbb40bfea09599ed2"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tests/test_synthetic_dataset.py",
+      "size_bytes": 3215,
+      "sha256": "3799f673b64b0204aa5201e4ff2433f7dc940a2012b0c3ef3baf6e9bece3d5ee"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/audit_opencd_dataset.py",
+      "size_bytes": 7148,
+      "sha256": "f27005de854f493fbd9e7506c1d19c525a483d900ac27b384900dfa023f1d8d1"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/build_opencd_dataset.py",
+      "size_bytes": 20228,
+      "sha256": "860e31cbe2d3b5342996912aed46029ab559c8e1887fcdb0b6bdf23f7bb3852f"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/compute_train_stats.py",
+      "size_bytes": 3777,
+      "sha256": "31247eaed775e30f6d9158dfce9c5106af165cd86dc6223ec2649b4c66910df0"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/install_overlay.py",
+      "size_bytes": 1658,
+      "sha256": "afa1277efac5da35c57ec7469012adc02044d2fcf0281cc3cec25e65bd340edc"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/render_configs.py",
+      "size_bytes": 10534,
+      "sha256": "b39de840688ca4cfc04083d31ed3e26d3309fbbc5f9def77ddcfac3c676094fb"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/run_benchmark.sh",
+      "size_bytes": 1464,
+      "sha256": "9270c32fe146907db9ad9d8ddef9126f181db6d14f8f26275fbd9299218e3adc"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/summarize_results.py",
+      "size_bytes": 2506,
+      "sha256": "d027703879d3b40364d4364ba51826458a947263470075fcfa38d5abe97f60db"
+    },
+    {
+      "path": "00_ORIGINAL_BUNDLE/riverbank_opencd_no2018_v1/tools/validate_opencd_runtime.py",
+      "size_bytes": 2403,
+      "sha256": "4709bb62978ea72497feb2cb796f330bcc6db0e761beed83f35a25c581ed48ee"
+    },
+    {
+      "path": "01_FINAL_SOURCE/CITATION.bib",
+      "size_bytes": 1851,
+      "sha256": "719464895ded0ef53d5ec2a289dfc8823961073856f1956b779e02c70cdaa865"
+    },
+    {
+      "path": "01_FINAL_SOURCE/MODEL_PROVENANCE.csv",
+      "size_bytes": 2175,
+      "sha256": "e0921aa9d6b623b07e7fb4e730a650664e3f914a0ab6eb8dc11c6fd6c508bb60"
+    },
+    {
+      "path": "01_FINAL_SOURCE/MODEL_REGISTRY_FINAL.json",
+      "size_bytes": 6721,
+      "sha256": "8269aaac933232a9d2aea9fe41e0146cd56819362f435db5e9581ce52be392b3"
+    },
+    {
+      "path": "01_FINAL_SOURCE/RESEARCH_PROTOCOL.md",
+      "size_bytes": 2950,
+      "sha256": "5e5cf3801bc9efa8397cbe721edc042a073d38bc4bc89fc75f0590d1ecbe71dd"
+    },
+    {
+      "path": "01_FINAL_SOURCE/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 822,
+      "sha256": "32ab58e3cbd3456f7a831e9e1edccf828d9768046fce07396bfd70e9919fa614"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/README.md",
+      "size_bytes": 204,
+      "sha256": "5e389f85b6d40d65712b2abeddf030b2ca272ba139031d6c87295e8ec6f07d0b"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/bit_v3b_precision_balanced.py",
+      "size_bytes": 15796,
+      "sha256": "dd0a85278a8b1beb466476c418400df571485908590e7f8dd35d56f84ab0fb5a"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/changeformer_mit_b0_v3b_precision_balanced.py",
+      "size_bytes": 16084,
+      "sha256": "b8af0bac6a62927dd00b588ee5690ebf875246f0c53ac45a626e8be7331adf7e"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/fc_ef_v3b_precision_balanced.py",
+      "size_bytes": 15118,
+      "sha256": "80833181a193ec1f6a3ca85dde2c5d213904316a2cc0328e33219d8b992fb10e"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/fc_siam_diff_v3b_precision_balanced.py",
+      "size_bytes": 15138,
+      "sha256": "1e94c9bb1107cb51a8595fe9a67a0c0b4eeb67b733aae34152327a97f632bffc"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/snunet_v3b_precision_balanced.py",
+      "size_bytes": 15126,
+      "sha256": "8761275ebfd6171eb12890751163faa2812cc29a53dd86b13fd2bbdc9ae10708"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/projects/vmd_riverbank/configs/v3/tinycd_ms3_v3b_precision_balanced.py",
+      "size_bytes": 15266,
+      "sha256": "333114ed9dbeeeab1e85033b137446c7f523f713f3bcda26923a96b5ab3178cb"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/__init__.py",
+      "size_bytes": 549,
+      "sha256": "cf2e233f4c36cb1b8038d452256e6926752dc9224d12be6709aa45d18017b0b0"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/datasets.py",
+      "size_bytes": 775,
+      "sha256": "e77528ab480a5d11838bab32232f3ae49eeedcf6b20c7f55ba8526b538d3efed"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/metrics.py",
+      "size_bytes": 3520,
+      "sha256": "e7c217ae2aa692f63104025ac5ba0873660474d12466e85e74a3cc65047d4091"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/models.py",
+      "size_bytes": 3324,
+      "sha256": "e8d2d89a3a19e1513962e85aa263b9efe35eae4a0b7e10e704a604c1fb0f34b6"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/transforms.py",
+      "size_bytes": 6849,
+      "sha256": "d864740f4e77b9bf86b8c1345bb079bfd93c2260e5940d77a983e41736589b38"
+    },
+    {
+      "path": "01_FINAL_SOURCE/overlay/riverbank_opencd/v3_extensions.py",
+      "size_bytes": 13060,
+      "sha256": "40b7d1d293c32c463fdece4d0c64e561deb4a187d3f8a74103261b925edddcf3"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/analyze_best_model_snunet.py",
+      "size_bytes": 8305,
+      "sha256": "0e5fdcb07d4b6798f28bc6df51967224c2e26d703fcd01a6a900c8aab77b2c0e"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/audit_opencd_dataset.py",
+      "size_bytes": 7148,
+      "sha256": "f27005de854f493fbd9e7506c1d19c525a483d900ac27b384900dfa023f1d8d1"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/build_opencd_dataset.py",
+      "size_bytes": 20325,
+      "sha256": "4359abc190d733d11330406755f372cfa270ab69850134a400e511bdca0caef5"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/build_train_only_bank_zone.py",
+      "size_bytes": 2528,
+      "sha256": "092442387e82d32198c4caefc2591df01eda3f5908e8e994d6ee9fd76ed87e26"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/compute_train_stats.py",
+      "size_bytes": 3777,
+      "sha256": "31247eaed775e30f6d9158dfce9c5106af165cd86dc6223ec2649b4c66910df0"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/export_qualitative_all_models.py",
+      "size_bytes": 10399,
+      "sha256": "b346f4f6a37cb7decd44ae945df6b1cb7318354b2fb13843b2466ef0d8676fef"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/generate_benchmark_figures.py",
+      "size_bytes": 3738,
+      "sha256": "5f673b90274dec1965ce26b0ab334fac1821daefcb429d39d564237fab2883fa"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/install_overlay.py",
+      "size_bytes": 1721,
+      "sha256": "0a47d63d2d941988eab89167148b508903d53bf81222e81dcdec8e7ac43131f3"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/patch_opencd_runtime.py",
+      "size_bytes": 1182,
+      "sha256": "3c380d0ffa130474a7cc366352e910da58d1555d2c3daf248b3fdc377debce4e"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/rebuild_v3_dataset.py",
+      "size_bytes": 3268,
+      "sha256": "323200315fcf24910fad827f3936d348f7548907757370733ace1020e31667a8"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/render_configs.py",
+      "size_bytes": 10534,
+      "sha256": "b39de840688ca4cfc04083d31ed3e26d3309fbbc5f9def77ddcfac3c676094fb"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/restore_release_archives.py",
+      "size_bytes": 1887,
+      "sha256": "8d97c4a74240538360b403a615c74281bbeeb170d9fb9a5593862230e6e3b500"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/run_benchmark.sh",
+      "size_bytes": 1464,
+      "sha256": "9270c32fe146907db9ad9d8ddef9126f181db6d14f8f26275fbd9299218e3adc"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/summarize_results.py",
+      "size_bytes": 2506,
+      "sha256": "d027703879d3b40364d4364ba51826458a947263470075fcfa38d5abe97f60db"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/validate_final_runtime.py",
+      "size_bytes": 1232,
+      "sha256": "e578de5710c2a72d1ae2d0490a3f265016ae4c1fe0d251e915ef01e987be3d7c"
+    },
+    {
+      "path": "01_FINAL_SOURCE/tools/validate_opencd_runtime.py",
+      "size_bytes": 2403,
+      "sha256": "4709bb62978ea72497feb2cb796f330bcc6db0e761beed83f35a25c581ed48ee"
+    },
+    {
+      "path": "02_ENVIRONMENT/environment_spec.json",
+      "size_bytes": 917,
+      "sha256": "04acee7f8e6341d4a190be4d657b35012f7cb9c8608f85ac67feee2d6ae46d31"
+    },
+    {
+      "path": "02_ENVIRONMENT/requirements-lock.txt",
+      "size_bytes": 254,
+      "sha256": "2500a6cced58114a46269baf5b79a433cd198ff13d598ef9c0623cb24e802f18"
+    },
+    {
+      "path": "02_ENVIRONMENT/setup_kaggle_exact.sh",
+      "size_bytes": 2619,
+      "sha256": "d02f0c027f7b1c37fd00b34d8295b6ebe2b75a1b100344d4a47a71d19f15b9ec"
+    },
+    {
+      "path": "02_ENVIRONMENT/verify_environment.py",
+      "size_bytes": 2012,
+      "sha256": "3f389f3cec154b5b3f21669cee7bda4755f9ebec5dcdad09756a03710a987d52"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/EXPECTED_DATASET_PROTOCOL.json",
+      "size_bytes": 1911,
+      "sha256": "c5d40e4642d5546192d05e775c4b1b3cb04a459ee7185287d0d2b90a0edaee69"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/PAIR_SPLIT_NO_2018_2019.json",
+      "size_bytes": 164,
+      "sha256": "ffd9d00a791e0cdb858bc322e12948656e5f06ae961078ef322a9a47c97268fa"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/canonical_splits/test.txt",
+      "size_bytes": 7504,
+      "sha256": "ba8fb0c70e0ab0ff79a1b5a78fe238a2eafe2d8fa4a1c2b3a01f834d07440614"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/canonical_splits/train.txt",
+      "size_bytes": 29400,
+      "sha256": "3317172e8b88841c2c16270062d998625276b4ca04ca8abea5900c2ee9da0e1e"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/canonical_splits/train_v3_balanced.txt",
+      "size_bytes": 44800,
+      "sha256": "6053e83323f85035cbba947f6738e6daa0c71c5a5911ba64047dd232a755a421"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/canonical_splits/val.txt",
+      "size_bytes": 3752,
+      "sha256": "301f306907e3299b8825dfa0ef77ff5962221c08d6c9d0f32183cf22435cca71"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/dataset_stats_v3.json",
+      "size_bytes": 1258,
+      "sha256": "35b755b59a88c1c5acbd31947bbdd765156ca98a37f05a332251528dec501e0b"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/prepare_dataset_strict.py",
+      "size_bytes": 5803,
+      "sha256": "289cac2bff21c31699f61a3a351c7500fcbdb130bf4a3ee09f24f998bf46510d"
+    },
+    {
+      "path": "03_DATA_PROTOCOL/verify_canonical_dataset.py",
+      "size_bytes": 1011,
+      "sha256": "8f68c1afec4ef02967c0c7a3321752fb769d4152672e9f4819a4847b279ddeaa"
+    },
+    {
+      "path": "04_RUN/package_results.py",
+      "size_bytes": 803,
+      "sha256": "1336652b394f834702d27857212116c6ba1a41399f75ad61eb04e6f1ae87a68f"
+    },
+    {
+      "path": "04_RUN/smoke_test.sh",
+      "size_bytes": 864,
+      "sha256": "9e7c8d0a075c9acdd3f50aab484652ab0c6edc15ef8175b3df45d4baeeb27fe5"
+    },
+    {
+      "path": "04_RUN/test_official_checkpoints.py",
+      "size_bytes": 2386,
+      "sha256": "4444106d040621e015074f592c4ffadbbf8b43f8c90abfa0284a718a39bc2eba"
+    },
+    {
+      "path": "04_RUN/train_all.sh",
+      "size_bytes": 1091,
+      "sha256": "bfb0fea8331bf89129e7fbf2f7f9afc072ae36597415b6640f9869170d64a185"
+    },
+    {
+      "path": "05_RELEASES/BIT_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 11668729,
+      "sha256": "ac0aa5b6c7a3e65e8ffecc33cbf2191932867ad2dc7290a81cdb924d85b13c45"
+    },
+    {
+      "path": "05_RELEASES/CHANGEFORMER_MIT_B0_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 15277093,
+      "sha256": "9a7b50f7185a6d13882b7d8fa11134d38f961640410b2eb3ec6c2d5848889f83"
+    },
+    {
+      "path": "05_RELEASES/FC_EF_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 5545759,
+      "sha256": "78340305e7b66d78904a61bc8ab3fb0999f9c405e32111bee0d51a68e82ef3eb"
+    },
+    {
+      "path": "05_RELEASES/FC_SIAM_DIFF_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 5698901,
+      "sha256": "8896163e79fc529d2604d73972869d48ae0a5170e4680842c991c83964184a72"
+    },
+    {
+      "path": "05_RELEASES/SNUNET_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 11914327,
+      "sha256": "479676f84e9d73c1cb0879c3f73ac9a83c3b77ad0274e344430c23d74d21eb63"
+    },
+    {
+      "path": "05_RELEASES/TINYCD_MS3_V3B_FULL100_RELEASE.zip",
+      "size_bytes": 1776956,
+      "sha256": "2ce38a9564d8dc7bf3194f046b9b0955a4ec93948d7042d82a3f5362d07700ba"
+    },
+    {
+      "path": "06_NOTEBOOK/KAGGLE_REPRODUCE_RIVERBANK_V3.ipynb",
+      "size_bytes": 3728,
+      "sha256": "de9773ebfe8663e8649dd2e11471b4b9473af66128e52cd82ff97ad22e5b058f"
+    },
+    {
+      "path": "07_DOCS/CHANGELOG_FROM_ORIGINAL.md",
+      "size_bytes": 1882,
+      "sha256": "42704e6d6bd024d44ab536881c8aff50ec15a1230541bff28c92dd8a873f3441"
+    },
+    {
+      "path": "07_DOCS/HUONG_DAN_TAI_LAP_OPENCD_RIVERBANK_V3.docx",
+      "size_bytes": 46072,
+      "sha256": "b5e37eb8f2d470db4d8f3c14b52366bac162a617cb7750458caadc3873b6f110"
+    },
+    {
+      "path": "07_DOCS/HUONG_DAN_TAI_LAP_OPENCD_RIVERBANK_V3.pdf",
+      "size_bytes": 220600,
+      "sha256": "d33bec3531fb8db0016b69bf1d272c36ccc1c2fe63ac0c0b0fe1bbf15b83ee82"
+    },
+    {
+      "path": "07_DOCS/HUONG_DAN_TAI_LAP_VI.md",
+      "size_bytes": 1841,
+      "sha256": "fede53cdb8688884e1db764cb77ef62f4ed237bd9550a39db377d2fdda8e4333"
+    },
+    {
+      "path": "07_DOCS/MODEL_ARCHITECTURE_AND_MODIFICATIONS.md",
+      "size_bytes": 1022,
+      "sha256": "a3c65d24ff3aa11391a24b193fc6cc846444999d6b59d8360b68bbb0baab53ba"
+    },
+    {
+      "path": "07_DOCS/REPRODUCIBILITY_LIMITS.md",
+      "size_bytes": 638,
+      "sha256": "8d3a30da70efcd024acfda559627141aa8ad17f505a9172448afba781dae289c"
+    },
+    {
+      "path": "README_FIRST_VI.md",
+      "size_bytes": 2755,
+      "sha256": "86db4748ae1e3e95de0f8dd54ab484c0367107e26f88f0731b26b74aceec6f64"
+    }
+  ]
+}

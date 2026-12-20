@@ -1,0 +1,113 @@
+{
+  "bit": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 59,
+    "best_validation_selection_score": 0.5155772201278396,
+    "test_log_checks": {
+      "overall": {
+        "status": "not_in_supplied_archive"
+      },
+      "2024_2025": {
+        "status": "not_in_supplied_archive"
+      },
+      "2025_2026": {
+        "status": "not_in_supplied_archive"
+      }
+    }
+  },
+  "fc_ef": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 49,
+    "best_validation_selection_score": 0.4336036564142056,
+    "test_log_checks": {
+      "overall": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.875360797701456e-05
+      },
+      "2024_2025": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.9449733485362746e-05
+      },
+      "2025_2026": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.227710609694402e-05
+      }
+    }
+  },
+  "fc_siam_diff": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 77,
+    "best_validation_selection_score": 0.3896608534563189,
+    "test_log_checks": {
+      "overall": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.665401559367233e-05
+      },
+      "2024_2025": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.1526078679021694e-05
+      },
+      "2025_2026": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.468937875756751e-05
+      }
+    }
+  },
+  "snunet": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 47,
+    "best_validation_selection_score": 0.687333087651947,
+    "test_log_checks": {
+      "overall": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.9412350731636856e-05
+      },
+      "2024_2025": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.656989599127748e-05
+      },
+      "2025_2026": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.977772247305445e-05
+      }
+    }
+  },
+  "changeformer": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 71,
+    "best_validation_selection_score": 0.5757953269609568,
+    "test_log_checks": {
+      "overall": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.989714658121258e-05
+      },
+      "2024_2025": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.541335385133127e-05
+      },
+      "2025_2026": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.7221219421023086e-05
+      }
+    }
+  },
+  "tinycd": {
+    "validation_epochs": 100,
+    "best_validation_epoch": 75,
+    "best_validation_selection_score": 0.5212315619905565,
+    "test_log_checks": {
+      "overall": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 3.3768605606776525e-05
+      },
+      "2024_2025": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.061912189617933e-05
+      },
+      "2025_2026": {
+        "status": "matches_registry_rounding",
+        "max_absolute_difference": 4.211338223381045e-05
+      }
+    }
+  }
+}

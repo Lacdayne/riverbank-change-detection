@@ -1,0 +1,11 @@
+{
+  "mode": "force_original_protocol",
+  "observed_bank_zone_pixels": 3845672,
+  "documented_bank_zone_pixels": 3931686,
+  "patch_ids_source": "/kaggle/input/datasets/halcch/opencd/RIVERBANK_OPENCD_REPRODUCIBILITY_FINAL/03_DATA_PROTOCOL/canonical_splits",
+  "train_count": 1050,
+  "val_count": 134,
+  "test_count": 268,
+  "train_v3_balanced_entries": 1600,
+  "regenerated_missing_patches": 78
+}

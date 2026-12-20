@@ -1,0 +1,153 @@
+{
+  "dataset_name": "VMD-RiverBank-OpenCD-5Band-3Class",
+  "builder_version": "1.1.0",
+  "source_band_order": [
+    "Blue",
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "stored_band_order": [
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "stored_dtype": "float32 reflectance",
+  "source_scale_applied": 0.0001,
+  "input_nodata": 0.0,
+  "output_nodata": -9999.0,
+  "raw_label_mapping": {
+    "0": "stable_land",
+    "1": "stable_water",
+    "2": "erosion",
+    "3": "deposition",
+    "255": "ignore"
+  },
+  "output_label_mapping": {
+    "0": "stable",
+    "1": "erosion",
+    "2": "deposition",
+    "255": "ignore"
+  },
+  "label_interpretation": "agreement_with_pseudo_labels_not_field_ground_truth_accuracy",
+  "patch_size": 256,
+  "train_stride": 128,
+  "eval_stride": 256,
+  "min_valid_ratio": 0.75,
+  "min_analysis_coverage": 0.05,
+  "calendar_years_by_split": {
+    "train": [
+      2019,
+      2020,
+      2021
+    ],
+    "val": [
+      2022,
+      2023
+    ],
+    "test": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "pair_report": [
+    {
+      "year_a": 2019,
+      "year_b": 2020,
+      "split": "train",
+      "patches": 501,
+      "rejected_low_pair_validity": 33,
+      "rejected_low_analysis_coverage": 866
+    },
+    {
+      "year_a": 2020,
+      "year_b": 2021,
+      "split": "train",
+      "patches": 501,
+      "rejected_low_pair_validity": 33,
+      "rejected_low_analysis_coverage": 866
+    },
+    {
+      "year_a": 2021,
+      "year_b": 2022,
+      "split": "drop",
+      "patches": 0
+    },
+    {
+      "year_a": 2022,
+      "year_b": 2023,
+      "split": "val",
+      "patches": 124,
+      "rejected_low_pair_validity": 13,
+      "rejected_low_analysis_coverage": 223
+    },
+    {
+      "year_a": 2023,
+      "year_b": 2024,
+      "split": "drop",
+      "patches": 0
+    },
+    {
+      "year_a": 2024,
+      "year_b": 2025,
+      "split": "test",
+      "patches": 124,
+      "rejected_low_pair_validity": 13,
+      "rejected_low_analysis_coverage": 223
+    },
+    {
+      "year_a": 2025,
+      "year_b": 2026,
+      "split": "test",
+      "patches": 124,
+      "rejected_low_pair_validity": 13,
+      "rejected_low_analysis_coverage": 223
+    }
+  ],
+  "sample_counts": {
+    "train": 1002,
+    "val": 124,
+    "test": 248
+  },
+  "balanced_train_entries": 3760,
+  "class_pixel_counts": {
+    "train": {
+      "0": 26858886,
+      "1": 275798,
+      "2": 411006,
+      "255": 38121382
+    },
+    "val": {
+      "0": 3318703,
+      "1": 48815,
+      "2": 23569,
+      "255": 4735377
+    },
+    "test": {
+      "0": 6628206,
+      "1": 125023,
+      "2": 34794,
+      "255": 9464905
+    }
+  },
+  "source_files": {
+    "annual": {
+      "2019": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2019.tif",
+      "2020": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2020.tif",
+      "2021": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2021.tif",
+      "2022": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2022.tif",
+      "2023": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2023.tif",
+      "2024": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2024.tif",
+      "2025": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2025.tif",
+      "2026": "/kaggle/working/canonical_input_normalized/annual_composites_2019_2026/composite_corridor_s2_2026.tif"
+    },
+    "labels": "/kaggle/working/canonical_input_normalized/pseudo_labels_2019_2026",
+    "analysis_mask": "/kaggle/working/bank_zone_train_only_300m.tif"
+  },
+  "metadata_sha256": "b03beec21e070ff629a57a4bd864ee5bd70b3f9bf66bcda8036ac9e2acfedee8"
+}

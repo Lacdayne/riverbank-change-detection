@@ -1,0 +1,17 @@
+{
+  "unit_tests": {
+    "passed": 20,
+    "failed": 0,
+    "scope": "CPU/lightweight; original class body tests with registry stand-ins"
+  },
+  "raw_manifest": "15/15",
+  "protected_files": 44,
+  "release_archives": 8,
+  "supported_notebooks": 6,
+  "supported_notebook_schema_and_ast": "pass",
+  "relative_markdown_links": "pass",
+  "secret_pattern_scan": "no matches in tested patterns; not a full audit",
+  "gpu_inference": "not_run",
+  "refined_raster_byte_check": "not_run",
+  "public_accounts": "not_published"
+}

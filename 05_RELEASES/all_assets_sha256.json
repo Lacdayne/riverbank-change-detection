@@ -1,0 +1,42 @@
+{
+  "BIT_V3B_FULL100_RELEASE.zip": {
+    "size": 11668729,
+    "sha256": "ac0aa5b6c7a3e65e8ffecc33cbf2191932867ad2dc7290a81cdb924d85b13c45",
+    "checkpoint_path": "best_rb_Score_selection_epoch_59.pth"
+  },
+  "CHANGEFORMER_MIT_B0_V3B_FULL100_RELEASE.zip": {
+    "size": 15277093,
+    "sha256": "9a7b50f7185a6d13882b7d8fa11134d38f961640410b2eb3ec6c2d5848889f83",
+    "checkpoint_path": "best_rb_Score_selection_epoch_71.pth"
+  },
+  "FC_EF_V3B_FULL100_RELEASE.zip": {
+    "size": 5545759,
+    "sha256": "78340305e7b66d78904a61bc8ab3fb0999f9c405e32111bee0d51a68e82ef3eb",
+    "checkpoint_path": "best_rb_Score_selection_epoch_49.pth"
+  },
+  "FC_SIAM_DIFF_V3B_FULL100_RELEASE.zip": {
+    "size": 5698901,
+    "sha256": "8896163e79fc529d2604d73972869d48ae0a5170e4680842c991c83964184a72",
+    "checkpoint_path": "best_rb_Score_selection_epoch_77.pth"
+  },
+  "RIVERBANK_SNUNET_BEST_V5_FINAL_PACKAGE.zip": {
+    "size": 123041770,
+    "sha256": "113db590c0178921c24eab0ad25a5cccffe50e770e340761cb31c4dd22ab1d0c",
+    "checkpoint_path": "02_CHECKPOINT/best_rb_Score_selection_epoch_91.pth"
+  },
+  "SNUNET_REFINED_EXPERIMENT_RESULTS.zip": {
+    "size": 13159695,
+    "sha256": "3f8e9db85f4d5001a5fa159be9f2e4989864747c12e8506c0b635d820173dde5",
+    "checkpoint_path": "best_rb_Score_selection_epoch_84.pth"
+  },
+  "SNUNET_V3B_FULL100_RELEASE.zip": {
+    "size": 11914327,
+    "sha256": "479676f84e9d73c1cb0879c3f73ac9a83c3b77ad0274e344430c23d74d21eb63",
+    "checkpoint_path": "best_rb_Score_selection_epoch_47.pth"
+  },
+  "TINYCD_MS3_V3B_FULL100_RELEASE.zip": {
+    "size": 1776956,
+    "sha256": "2ce38a9564d8dc7bf3194f046b9b0955a4ec93948d7042d82a3f5362d07700ba",
+    "checkpoint_path": "best_rb_Score_selection_epoch_75.pth"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "band_order": [
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "train_samples": 1002,
+  "mean": [
+    0.08741654372574896,
+    0.07556962293237572,
+    0.20089886500445214,
+    0.14440476357061888,
+    0.09938273229076448
+  ],
+  "std": [
+    0.03589747786162699,
+    0.045286088548317824,
+    0.13867687987810276,
+    0.0976016970645564,
+    0.07905046653863772
+  ],
+  "valid_values_per_band": [
+    55091380,
+    55091380,
+    55091380,
+    55091380,
+    55091380
+  ],
+  "class_names": [
+    "stable",
+    "erosion",
+    "deposition"
+  ],
+  "class_pixel_counts": [
+    26858886,
+    275798,
+    411006
+  ],
+  "class_frequencies": [
+    0.9750667345780774,
+    0.010012383062468213,
+    0.01492088235945442
+  ],
+  "class_weights_inverse_sqrt_normalized": [
+    0.24258435548584956,
+    1.5157588209051678,
+    1.2416568236089824
+  ],
+  "fill_values_for_nodata": [
+    0.08741654372574896,
+    0.07556962293237572,
+    0.20089886500445214,
+    0.14440476357061888,
+    0.09938273229076448
+  ],
+  "notes": [
+    "Statistics use only the train split and pixels whose label is not 255.",
+    "A and B observations are pooled for normalization.",
+    "Weights are bounded inverse-square-root frequency weights, normalized to mean 1."
+  ]
+}

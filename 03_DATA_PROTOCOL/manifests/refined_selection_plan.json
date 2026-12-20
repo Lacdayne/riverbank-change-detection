@@ -1,0 +1,22 @@
+{
+  "status": "not byte-verified: raster files unavailable here",
+  "kaggle_slug": "halcch/vmd-riverbank-s2-refined-v1",
+  "relative_annual_dir": "vmd_riverbank_data/composite_s2__cfg_b4b5dad7_tiled",
+  "relative_label_dir": "vmd_riverbank_pseudo_label_rasters_s2",
+  "expected_counts": {
+    "train": 1002,
+    "val": 124,
+    "test": 248
+  },
+  "annual_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "note": "Path from recorded Refined notebook output. Capture fresh hashes from the pinned Kaggle dataset version; do not automatically fall back to another candidate."
+}

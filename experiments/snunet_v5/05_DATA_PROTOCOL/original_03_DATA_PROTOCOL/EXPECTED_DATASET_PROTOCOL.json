@@ -1,0 +1,99 @@
+{
+  "dataset_name": "VMD-RiverBank-OpenCD-V3",
+  "source_annual_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "source_label_pairs": [
+    "2019_2020",
+    "2020_2021",
+    "2021_2022",
+    "2022_2023",
+    "2023_2024",
+    "2024_2025",
+    "2025_2026"
+  ],
+  "source_band_order": [
+    "Blue",
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "stored_band_order": [
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "raw_label_mapping": {
+    "0": "stable_land",
+    "1": "stable_water",
+    "2": "erosion",
+    "3": "deposition",
+    "255": "ignore"
+  },
+  "output_label_mapping": {
+    "0": "stable",
+    "1": "erosion",
+    "2": "deposition",
+    "255": "ignore"
+  },
+  "pair_split": {
+    "2019_2020": "train",
+    "2020_2021": "train",
+    "2021_2022": "drop",
+    "2022_2023": "val",
+    "2023_2024": "drop",
+    "2024_2025": "test",
+    "2025_2026": "test"
+  },
+  "bank_zone": {
+    "source": "train labels only",
+    "dilation_pixels": 30,
+    "expected_pixels": 3931686,
+    "expected_fraction_approx": 0.15769
+  },
+  "patch_size": 256,
+  "train_stride": 128,
+  "eval_stride": 256,
+  "min_valid_ratio": 0.75,
+  "min_analysis_coverage": 0.05,
+  "input_nodata": 0,
+  "source_scale": 0.0001,
+  "canonical_counts": {
+    "train": 1050,
+    "val": 134,
+    "test": 268,
+    "train_v3_balanced_entries": 1600
+  },
+  "canonical_class_pixels": {
+    "train": {
+      "stable": 29646439,
+      "erosion": 283160,
+      "deposition": 424549,
+      "ignore": 38458652
+    },
+    "val": {
+      "stable": 3710097,
+      "erosion": 50507,
+      "deposition": 25117,
+      "ignore": 4996103
+    },
+    "test": {
+      "stable": 7392504,
+      "erosion": 146713,
+      "deposition": 38638,
+      "ignore": 9985793
+    }
+  },
+  "note": "Exact metric reproduction requires the generated patch IDs to match canonical_splits exactly."
+}

@@ -1,0 +1,60 @@
+{
+  "dataset_root": "/kaggle/working/VMD-RiverBank-OpenCD-REFINED",
+  "status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "splits": {
+    "train": {
+      "samples": 1002,
+      "class_pixel_counts": {
+        "0": 26858886,
+        "1": 275798,
+        "2": 411006,
+        "255": 38121382
+      },
+      "change_fraction_valid": 0.024933265421922632,
+      "errors": [],
+      "warnings": []
+    },
+    "val": {
+      "samples": 124,
+      "class_pixel_counts": {
+        "0": 3318703,
+        "1": 48815,
+        "2": 23569,
+        "255": 4735377
+      },
+      "change_fraction_valid": 0.021345368019163178,
+      "errors": [],
+      "warnings": []
+    },
+    "test": {
+      "samples": 248,
+      "class_pixel_counts": {
+        "0": 6628206,
+        "1": 125023,
+        "2": 34794,
+        "255": 9464905
+      },
+      "change_fraction_valid": 0.023543968545775406,
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "calendar_years_by_split": {
+    "train": [
+      2019,
+      2020,
+      2021
+    ],
+    "val": [
+      2022,
+      2023
+    ],
+    "test": [
+      2024,
+      2025,
+      2026
+    ]
+  }
+}

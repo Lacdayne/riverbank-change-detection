@@ -1,0 +1,255 @@
+{
+  "manifest_sha256": "2b7c507e0f5c0e465813a313cf5d74e8716433f0a53daa102224bfa0bf0bde6a",
+  "all_15_hashes_match": true,
+  "checks": [
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2019.tif",
+      "size": 87209784,
+      "sha256": "1c7947df13d1a2d6237e54315acde7a429c93463503947f017caf71e547da6da",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2020.tif",
+      "size": 86485374,
+      "sha256": "44fec9d8600aaf8c918eed9975c50c4a6a908e854a58cb0283ba95ea0818a6fa",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2021.tif",
+      "size": 88392549,
+      "sha256": "97549fdc0beb354cda217698f4df0b89f927b10e241b110ca6b2eea046084ff2",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2022.tif",
+      "size": 86195913,
+      "sha256": "063e7e39d02bc849e43373e2addfc03e525bd4f2c4e7f4fac56d876237166504",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2023.tif",
+      "size": 87121904,
+      "sha256": "454db7593df93825c4bf1de822bd6fd7cccb31662d06a5eac42c8e1c60857d1c",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2024.tif",
+      "size": 86394466,
+      "sha256": "1d01a47b844ba4b874b66f8b8921bb5f8ae7c2d5c4f4190860336d8b05a255d4",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2025.tif",
+      "size": 87427902,
+      "sha256": "fac5e7386eb06a24e91bcf5333c44aa4f2472aeda1e1b5423a5644d42342a078",
+      "match": true
+    },
+    {
+      "path": "annual_composites_2019_2026/composite_corridor_s2_2026.tif",
+      "size": 85879675,
+      "sha256": "d8f7e4235274b7e38c77fd40bae449ca7e068d2abc13661c44488288426478a2",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2019_2020.tif",
+      "size": 145438,
+      "sha256": "018d062781dcd91047a7247964c59293e46dd4c0a2e49cf40df5134a7e830403",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2020_2021.tif",
+      "size": 145591,
+      "sha256": "7935d08ca81d5bb7e0534c8f9e09db4319f758114665dd9c0a3f8d2a93343be1",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2021_2022.tif",
+      "size": 152137,
+      "sha256": "e97db73c71f6cd27adec250b61ec6c7c0878b2f08473cbe4afd276287c94f25a",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2022_2023.tif",
+      "size": 155348,
+      "sha256": "5cc0a571b4775bafadc068d98199b97d869bd32844cf12c6e339f8fed7af169e",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2023_2024.tif",
+      "size": 142790,
+      "sha256": "a83b4ac24a4888cab0df41aa767315f9bd0fad7206c9528f2805617f9e547c4e",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2024_2025.tif",
+      "size": 147291,
+      "sha256": "2c22d7ba62525d1d105384739aff6c2eaef3ffcc9d2738429dc90bc7bfd4ecc8",
+      "match": true
+    },
+    {
+      "path": "pseudo_labels_2019_2026/change_2025_2026.tif",
+      "size": 176517,
+      "sha256": "b4280abf9184a575a4eca084da48f6b4101b3edf69c4cc67a16e2c69d71cff38",
+      "match": true
+    }
+  ],
+  "crs": "EPSG:32648",
+  "width": 4683,
+  "height": 5324,
+  "pixel_size_m": 10,
+  "canonical_expected_bank_zone": 3931686,
+  "observed_bank_zone": 3845672,
+  "v5_saved_mask_equal_pixelwise": true,
+  "v5_saved_mask_sha256": "2d2a490044e443092c9447c1faac238bad0746b620e6cbb7b0d9fff174a85725",
+  "splits": {
+    "train": {
+      "canonical_count": 1050,
+      "observed_count": 1002,
+      "missing": [
+        "VMD_2019_2020_r00000_c00512",
+        "VMD_2019_2020_r00128_c00512",
+        "VMD_2019_2020_r00256_c00512",
+        "VMD_2019_2020_r00512_c00256",
+        "VMD_2019_2020_r01152_c01920",
+        "VMD_2019_2020_r01408_c00384",
+        "VMD_2019_2020_r01536_c00000",
+        "VMD_2019_2020_r01792_c00128",
+        "VMD_2019_2020_r01792_c01536",
+        "VMD_2019_2020_r01792_c02176",
+        "VMD_2019_2020_r01792_c03072",
+        "VMD_2019_2020_r01920_c01664",
+        "VMD_2019_2020_r01920_c02688",
+        "VMD_2019_2020_r02048_c00256",
+        "VMD_2019_2020_r02048_c03456",
+        "VMD_2019_2020_r02176_c01408",
+        "VMD_2019_2020_r02560_c00384",
+        "VMD_2019_2020_r02816_c02560",
+        "VMD_2019_2020_r02816_c03328",
+        "VMD_2019_2020_r03456_c02048",
+        "VMD_2019_2020_r03712_c02176",
+        "VMD_2019_2020_r03840_c02176",
+        "VMD_2019_2020_r03968_c02176",
+        "VMD_2019_2020_r04352_c01792",
+        "VMD_2020_2021_r00000_c00512",
+        "VMD_2020_2021_r00128_c00512",
+        "VMD_2020_2021_r00256_c00512",
+        "VMD_2020_2021_r00512_c00256",
+        "VMD_2020_2021_r01152_c01920",
+        "VMD_2020_2021_r01408_c00384",
+        "VMD_2020_2021_r01536_c00000",
+        "VMD_2020_2021_r01792_c00128",
+        "VMD_2020_2021_r01792_c01536",
+        "VMD_2020_2021_r01792_c02176",
+        "VMD_2020_2021_r01792_c03072",
+        "VMD_2020_2021_r01920_c01664",
+        "VMD_2020_2021_r01920_c02688",
+        "VMD_2020_2021_r02048_c00256",
+        "VMD_2020_2021_r02048_c03456",
+        "VMD_2020_2021_r02176_c01408",
+        "VMD_2020_2021_r02560_c00384",
+        "VMD_2020_2021_r02816_c02560",
+        "VMD_2020_2021_r02816_c03328",
+        "VMD_2020_2021_r03456_c02048",
+        "VMD_2020_2021_r03712_c02176",
+        "VMD_2020_2021_r03840_c02176",
+        "VMD_2020_2021_r03968_c02176",
+        "VMD_2020_2021_r04352_c01792"
+      ],
+      "extra": [],
+      "observed_class_pixels": {
+        "0": 26858886,
+        "2": 411006,
+        "255": 38121382,
+        "1": 275798
+      }
+    },
+    "val": {
+      "canonical_count": 134,
+      "observed_count": 124,
+      "missing": [
+        "VMD_2022_2023_r00000_c00512",
+        "VMD_2022_2023_r00256_c00512",
+        "VMD_2022_2023_r00512_c00256",
+        "VMD_2022_2023_r01536_c00000",
+        "VMD_2022_2023_r01792_c01536",
+        "VMD_2022_2023_r01792_c03072",
+        "VMD_2022_2023_r02048_c00256",
+        "VMD_2022_2023_r02816_c02560",
+        "VMD_2022_2023_r02816_c03328",
+        "VMD_2022_2023_r04352_c01792"
+      ],
+      "extra": [],
+      "observed_class_pixels": {
+        "0": 3318703,
+        "1": 48815,
+        "2": 23569,
+        "255": 4735377
+      }
+    },
+    "test": {
+      "canonical_count": 268,
+      "observed_count": 248,
+      "missing": [
+        "VMD_2024_2025_r00000_c00512",
+        "VMD_2024_2025_r00256_c00512",
+        "VMD_2024_2025_r00512_c00256",
+        "VMD_2024_2025_r01536_c00000",
+        "VMD_2024_2025_r01792_c01536",
+        "VMD_2024_2025_r01792_c03072",
+        "VMD_2024_2025_r02048_c00256",
+        "VMD_2024_2025_r02816_c02560",
+        "VMD_2024_2025_r02816_c03328",
+        "VMD_2024_2025_r04352_c01792",
+        "VMD_2025_2026_r00000_c00512",
+        "VMD_2025_2026_r00256_c00512",
+        "VMD_2025_2026_r00512_c00256",
+        "VMD_2025_2026_r01536_c00000",
+        "VMD_2025_2026_r01792_c01536",
+        "VMD_2025_2026_r01792_c03072",
+        "VMD_2025_2026_r02048_c00256",
+        "VMD_2025_2026_r02816_c02560",
+        "VMD_2025_2026_r02816_c03328",
+        "VMD_2025_2026_r04352_c01792"
+      ],
+      "extra": [],
+      "observed_class_pixels": {
+        "0": 6628206,
+        "1": 125023,
+        "2": 34794,
+        "255": 9464905
+      }
+    }
+  },
+  "interpretation": "Manifest-verified raw dataset rebuild differs from historical V3 canonical dataset. No model inference was performed. The 78 missing IDs are not automatically fabricated.",
+  "observed_train_stats": {
+    "mean": [
+      0.08741654372574896,
+      0.07556962293237572,
+      0.20089886500445214,
+      0.14440476357061888,
+      0.09938273229076448
+    ],
+    "std": [
+      0.03589747786162699,
+      0.045286088548317824,
+      0.13867687987810276,
+      0.0976016970645564,
+      0.07905046653863772
+    ],
+    "valid_values_per_band": [
+      55091380,
+      55091380,
+      55091380,
+      55091380,
+      55091380
+    ]
+  },
+  "comparison_to_saved_refined": {
+    "sample_counts_equal": true,
+    "label_histograms_equal": true,
+    "mean_matches": true,
+    "std_matches": true,
+    "valid_counts_match": true,
+    "note": "Aggregate matches do not prove per-pixel equality; refined rasters were not available for direct comparison. Do not attribute improvement to imagery or Copy-Paste alone."
+  }
+}

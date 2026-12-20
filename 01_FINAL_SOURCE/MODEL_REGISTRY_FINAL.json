@@ -1,0 +1,230 @@
+{
+  "bit": {
+    "display_name": "BIT",
+    "release_archive": "release_archives/BIT_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/bit_v3b_precision_balanced.py",
+    "best_epoch": 59,
+    "train_batch_size": 8,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.6781,
+      "F1_deposition": 0.4619,
+      "F1_change": 0.6379,
+      "Precision_change": 0.6526,
+      "Recall_change": 0.6238,
+      "F1_directional_hmean": 0.5495,
+      "Score_selection": 0.5937
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.3759,
+        "F1_deposition": 0.5051,
+        "F1_change": 0.4484,
+        "Precision_change": 0.5298,
+        "Recall_change": 0.3887,
+        "F1_directional_hmean": 0.431,
+        "Score_selection": 0.4397
+      },
+      "2025_2026": {
+        "F1_erosion": 0.7294,
+        "F1_deposition": 0.3637,
+        "F1_change": 0.7023,
+        "Precision_change": 0.6872,
+        "Recall_change": 0.7181,
+        "F1_directional_hmean": 0.4854,
+        "Score_selection": 0.5938
+      }
+    }
+  },
+  "fc_ef": {
+    "display_name": "FC-EF",
+    "release_archive": "release_archives/FC_EF_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/fc_ef_v3b_precision_balanced.py",
+    "best_epoch": 49,
+    "train_batch_size": 8,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.5389,
+      "F1_deposition": 0.4928,
+      "F1_change": 0.529,
+      "Precision_change": 0.76,
+      "Recall_change": 0.4057,
+      "F1_directional_hmean": 0.5148,
+      "Score_selection": 0.5219
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.3283,
+        "F1_deposition": 0.553,
+        "F1_change": 0.4444,
+        "Precision_change": 0.6943,
+        "Recall_change": 0.3268,
+        "F1_directional_hmean": 0.412,
+        "Score_selection": 0.4282
+      },
+      "2025_2026": {
+        "F1_erosion": 0.5817,
+        "F1_deposition": 0.3752,
+        "F1_change": 0.561,
+        "Precision_change": 0.7822,
+        "Recall_change": 0.4373,
+        "F1_directional_hmean": 0.4562,
+        "Score_selection": 0.5086
+      }
+    }
+  },
+  "fc_siam_diff": {
+    "display_name": "FC-Siam-Diff",
+    "release_archive": "release_archives/FC_SIAM_DIFF_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/fc_siam_diff_v3b_precision_balanced.py",
+    "best_epoch": 77,
+    "train_batch_size": 8,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.5425,
+      "F1_deposition": 0.1756,
+      "F1_change": 0.696,
+      "Precision_change": 0.8016,
+      "Recall_change": 0.615,
+      "F1_directional_hmean": 0.2653,
+      "Score_selection": 0.4807
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.2108,
+        "F1_deposition": 0.3222,
+        "F1_change": 0.5501,
+        "Precision_change": 0.7149,
+        "Recall_change": 0.447,
+        "F1_directional_hmean": 0.2549,
+        "Score_selection": 0.4025
+      },
+      "2025_2026": {
+        "F1_erosion": 0.6277,
+        "F1_deposition": 0.0777,
+        "F1_change": 0.7482,
+        "Precision_change": 0.828,
+        "Recall_change": 0.6824,
+        "F1_directional_hmean": 0.1383,
+        "Score_selection": 0.4432
+      }
+    }
+  },
+  "snunet": {
+    "display_name": "SNUNet-CD",
+    "release_archive": "release_archives/SNUNET_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/snunet_v3b_precision_balanced.py",
+    "best_epoch": 47,
+    "train_batch_size": 4,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.8183,
+      "F1_deposition": 0.6743,
+      "F1_change": 0.7931,
+      "Precision_change": 0.7759,
+      "Recall_change": 0.8112,
+      "F1_directional_hmean": 0.7394,
+      "Score_selection": 0.7663
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.6226,
+        "F1_deposition": 0.7287,
+        "F1_change": 0.6783,
+        "Precision_change": 0.7156,
+        "Recall_change": 0.6448,
+        "F1_directional_hmean": 0.6715,
+        "Score_selection": 0.6749
+      },
+      "2025_2026": {
+        "F1_erosion": 0.856,
+        "F1_deposition": 0.5506,
+        "F1_change": 0.8347,
+        "Precision_change": 0.7956,
+        "Recall_change": 0.8779,
+        "F1_directional_hmean": 0.6702,
+        "Score_selection": 0.7525
+      }
+    }
+  },
+  "changeformer": {
+    "display_name": "ChangeFormer MIT-B0",
+    "release_archive": "release_archives/CHANGEFORMER_MIT_B0_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/changeformer_mit_b0_v3b_precision_balanced.py",
+    "best_epoch": 71,
+    "train_batch_size": 4,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.7012,
+      "F1_deposition": 0.5119,
+      "F1_change": 0.6703,
+      "Precision_change": 0.6611,
+      "Recall_change": 0.6798,
+      "F1_directional_hmean": 0.5918,
+      "Score_selection": 0.6311
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.4307,
+        "F1_deposition": 0.5704,
+        "F1_change": 0.5046,
+        "Precision_change": 0.6025,
+        "Recall_change": 0.4341,
+        "F1_directional_hmean": 0.4908,
+        "Score_selection": 0.4977
+      },
+      "2025_2026": {
+        "F1_erosion": 0.7469,
+        "F1_deposition": 0.3833,
+        "F1_change": 0.7235,
+        "Precision_change": 0.6758,
+        "Recall_change": 0.7783,
+        "F1_directional_hmean": 0.5066,
+        "Score_selection": 0.615
+      }
+    }
+  },
+  "tinycd": {
+    "display_name": "TinyCD-MS3",
+    "release_archive": "release_archives/TINYCD_MS3_V3B_FULL100_RELEASE.zip",
+    "config": "overlay/projects/vmd_riverbank/configs/v3/tinycd_ms3_v3b_precision_balanced.py",
+    "best_epoch": 75,
+    "train_batch_size": 8,
+    "epochs": 100,
+    "seed": 42,
+    "overall_metrics": {
+      "F1_erosion": 0.7108,
+      "F1_deposition": 0.4888,
+      "F1_change": 0.6655,
+      "Precision_change": 0.6848,
+      "Recall_change": 0.6473,
+      "F1_directional_hmean": 0.5793,
+      "Score_selection": 0.6224
+    },
+    "period_metrics": {
+      "2024_2025": {
+        "F1_erosion": 0.4085,
+        "F1_deposition": 0.566,
+        "F1_change": 0.486,
+        "Precision_change": 0.5039,
+        "Recall_change": 0.4694,
+        "F1_directional_hmean": 0.4745,
+        "Score_selection": 0.4803
+      },
+      "2025_2026": {
+        "F1_erosion": 0.7778,
+        "F1_deposition": 0.3207,
+        "F1_change": 0.7368,
+        "Precision_change": 0.7558,
+        "Recall_change": 0.7187,
+        "F1_directional_hmean": 0.4541,
+        "Score_selection": 0.5955
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-08-01T15:34:14.901320",
+  "model": "RiverBank SNUNet-Best V5",
+  "best_checkpoint": "best_rb_Score_selection_epoch_91.pth",
+  "baseline": {
+    "model": "SNUNet-CD V3 baseline",
+    "period": "overall",
+    "F1_change": 0.7931,
+    "F1_erosion": 0.8183,
+    "F1_deposition": 0.6743,
+    "Score_selection": 0.7663,
+    "source": "reported V3 result"
+  },
+  "v5_results": [
+    {
+      "model": "RiverBank SNUNet-Best V5",
+      "period": "overall",
+      "F1_change": 0.7801213303944544,
+      "F1_erosion": 0.8066870957761834,
+      "F1_deposition": 0.6764596861657582,
+      "Score_selection": 0.7579887127018912,
+      "source": "parsed from V5 test output",
+      "metric_file": "/kaggle/working/riverbank_snunet_best_v5_tests/overall/20260801_151908/20260801_151908.json"
+    },
+    {
+      "model": "RiverBank SNUNet-Best V5",
+      "period": "2024_2025",
+      "F1_change": 0.660311331000362,
+      "F1_erosion": 0.613276881290941,
+      "F1_deposition": 0.7078100947905696,
+      "Score_selection": 0.6587362777827618,
+      "source": "parsed from V5 test output",
+      "metric_file": "/kaggle/working/riverbank_snunet_best_v5_tests/2024_2025/20260801_151935/20260801_151935.json"
+    },
+    {
+      "model": "RiverBank SNUNet-Best V5",
+      "period": "2025_2026",
+      "F1_change": 0.8287703395194054,
+      "F1_erosion": 0.8504217923011614,
+      "F1_deposition": 0.6105074779496358,
+      "Score_selection": 0.7697677842253996,
+      "source": "parsed from V5 test output",
+      "metric_file": "/kaggle/working/riverbank_snunet_best_v5_tests/2025_2026/20260801_151954/20260801_151954.json"
+    }
+  ],
+  "delta_v5_vs_baseline_overall": {
+    "F1_change": -0.012978669605545612,
+    "F1_erosion": -0.011612904223816667,
+    "F1_deposition": 0.0021596861657582345,
+    "Score_selection": -0.008311287298108816
+  },
+  "architecture_techniques": [
+    "Multispectral raw/index dual branch",
+    "NDVI, MNDWI, NDMI, NBR",
+    "Five-level temporal feature interaction",
+    "Dense nested SNUNet decoder",
+    "Global dilated context",
+    "Dynamic multi-scale fusion",
+    "Edge-guided feature gating",
+    "Deep supervision with three auxiliary heads",
+    "Focal + change Tversky + direction CE + class Dice + boundary loss",
+    "Shared spectral jitter",
+    "AdamW + AMP + gradient clipping + cosine schedule"
+  ],
+  "protocol": {
+    "train_pairs": [
+      "2019_2020",
+      "2020_2021"
+    ],
+    "drop_pairs": [
+      "2021_2022",
+      "2023_2024"
+    ],
+    "validation_pairs": [
+      "2022_2023"
+    ],
+    "test_pairs": [
+      "2024_2025",
+      "2025_2026"
+    ],
+    "bands": [
+      "Green",
+      "Red",
+      "NIR",
+      "SWIR1",
+      "SWIR2"
+    ],
+    "patch_size": 256,
+    "train_stride": 128,
+    "eval_stride": 256,
+    "epochs": 100,
+    "selection_metric": "rb/Score_selection"
+  },
+  "protocol_notice": {
+    "mode": "force_original_protocol",
+    "observed_bank_zone_pixels": 3845672,
+    "documented_bank_zone_pixels": 3931686,
+    "patch_ids_source": "/kaggle/input/datasets/halcch/opencd/RIVERBANK_OPENCD_REPRODUCIBILITY_FINAL/03_DATA_PROTOCOL/canonical_splits",
+    "train_count": 1050,
+    "val_count": 134,
+    "test_count": 268,
+    "train_v3_balanced_entries": 1600,
+    "regenerated_missing_patches": 78
+  }
+}

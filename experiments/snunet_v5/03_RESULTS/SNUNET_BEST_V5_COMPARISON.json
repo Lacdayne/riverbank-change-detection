@@ -1,0 +1,42 @@
+[
+  {
+    "model":"SNUNet-CD V3 baseline",
+    "period":"overall",
+    "F1_change":0.7931,
+    "F1_erosion":0.8183,
+    "F1_deposition":0.6743,
+    "Score_selection":0.7663,
+    "source":"reported V3 result",
+    "metric_file":null
+  },
+  {
+    "model":"RiverBank SNUNet-Best V5",
+    "period":"overall",
+    "F1_change":0.7801213304,
+    "F1_erosion":0.8066870958,
+    "F1_deposition":0.6764596862,
+    "Score_selection":0.7579887127,
+    "source":"parsed from V5 test output",
+    "metric_file":"\/kaggle\/working\/riverbank_snunet_best_v5_tests\/overall\/20260801_151908\/20260801_151908.json"
+  },
+  {
+    "model":"RiverBank SNUNet-Best V5",
+    "period":"2024_2025",
+    "F1_change":0.660311331,
+    "F1_erosion":0.6132768813,
+    "F1_deposition":0.7078100948,
+    "Score_selection":0.6587362778,
+    "source":"parsed from V5 test output",
+    "metric_file":"\/kaggle\/working\/riverbank_snunet_best_v5_tests\/2024_2025\/20260801_151935\/20260801_151935.json"
+  },
+  {
+    "model":"RiverBank SNUNet-Best V5",
+    "period":"2025_2026",
+    "F1_change":0.8287703395,
+    "F1_erosion":0.8504217923,
+    "F1_deposition":0.6105074779,
+    "Score_selection":0.7697677842,
+    "source":"parsed from V5 test output",
+    "metric_file":"\/kaggle\/working\/riverbank_snunet_best_v5_tests\/2025_2026\/20260801_151954\/20260801_151954.json"
+  }
+]

@@ -1,0 +1,7 @@
+﻿Model,Model_key,Best_epoch,Seed,F1_change,F1_erosion,F1_deposition,F1_directional_hmean,Precision_change,Recall_change,Score_selection
+SNUNet-CD,snunet,47,42,0.7931,0.8183,0.6743,0.7394,0.7759,0.8112,0.7663
+ChangeFormer MIT-B0,changeformer,71,42,0.6703,0.7012,0.5119,0.5918,0.6611,0.6798,0.6311
+TinyCD-MS3,tinycd,75,42,0.6655,0.7108,0.4888,0.5793,0.6848,0.6473,0.6224
+BIT,bit,59,42,0.6379,0.6781,0.4619,0.5495,0.6526,0.6238,0.5937
+FC-EF,fc_ef,49,42,0.5290,0.5389,0.4928,0.5148,0.7600,0.4057,0.5219
+FC-Siam-Diff,fc_siam_diff,77,42,0.6960,0.5425,0.1756,0.2653,0.8016,0.6150,0.4807

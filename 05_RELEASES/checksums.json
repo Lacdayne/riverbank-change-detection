@@ -1,0 +1,44 @@
+{
+  "bit": {
+    "filename": "BIT_V3B_FULL100_RELEASE.zip",
+    "size": 11668729,
+    "sha256": "ac0aa5b6c7a3e65e8ffecc33cbf2191932867ad2dc7290a81cdb924d85b13c45",
+    "checkpoint": "best_rb_Score_selection_epoch_59.pth",
+    "config": "bit_v3b_precision_balanced.py"
+  },
+  "fc_ef": {
+    "filename": "FC_EF_V3B_FULL100_RELEASE.zip",
+    "size": 5545759,
+    "sha256": "78340305e7b66d78904a61bc8ab3fb0999f9c405e32111bee0d51a68e82ef3eb",
+    "checkpoint": "best_rb_Score_selection_epoch_49.pth",
+    "config": "fc_ef_v3b_precision_balanced.py"
+  },
+  "fc_siam_diff": {
+    "filename": "FC_SIAM_DIFF_V3B_FULL100_RELEASE.zip",
+    "size": 5698901,
+    "sha256": "8896163e79fc529d2604d73972869d48ae0a5170e4680842c991c83964184a72",
+    "checkpoint": "best_rb_Score_selection_epoch_77.pth",
+    "config": "fc_siam_diff_v3b_precision_balanced.py"
+  },
+  "snunet": {
+    "filename": "SNUNET_V3B_FULL100_RELEASE.zip",
+    "size": 11914327,
+    "sha256": "479676f84e9d73c1cb0879c3f73ac9a83c3b77ad0274e344430c23d74d21eb63",
+    "checkpoint": "best_rb_Score_selection_epoch_47.pth",
+    "config": "snunet_v3b_precision_balanced.py"
+  },
+  "changeformer": {
+    "filename": "CHANGEFORMER_MIT_B0_V3B_FULL100_RELEASE.zip",
+    "size": 15277093,
+    "sha256": "9a7b50f7185a6d13882b7d8fa11134d38f961640410b2eb3ec6c2d5848889f83",
+    "checkpoint": "best_rb_Score_selection_epoch_71.pth",
+    "config": "changeformer_mit_b0_v3b_precision_balanced.py"
+  },
+  "tinycd": {
+    "filename": "TINYCD_MS3_V3B_FULL100_RELEASE.zip",
+    "size": 1776956,
+    "sha256": "2ce38a9564d8dc7bf3194f046b9b0955a4ec93948d7042d82a3f5362d07700ba",
+    "checkpoint": "best_rb_Score_selection_epoch_75.pth",
+    "config": "tinycd_ms3_v3b_precision_balanced.py"
+  }
+}

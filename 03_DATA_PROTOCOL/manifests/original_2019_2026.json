@@ -1,0 +1,116 @@
+{
+  "dataset": "VMD RiverBank data2 raw rasters 2019-2026",
+  "created_utc": "2026-07-31T21:33:28.221985+00:00",
+  "annual_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "label_pairs": [
+    "2019_2020",
+    "2020_2021",
+    "2021_2022",
+    "2022_2023",
+    "2023_2024",
+    "2024_2025",
+    "2025_2026"
+  ],
+  "annual_band_count": 6,
+  "annual_source_band_order": [
+    "Blue",
+    "Green",
+    "Red",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "raw_label_values": {
+    "0": "stable_land",
+    "1": "stable_water",
+    "2": "erosion",
+    "3": "deposition",
+    "255": "ignore"
+  },
+  "files": [
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2019.tif",
+      "size_bytes": 87209784,
+      "sha256": "1c7947df13d1a2d6237e54315acde7a429c93463503947f017caf71e547da6da"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2020.tif",
+      "size_bytes": 86485374,
+      "sha256": "44fec9d8600aaf8c918eed9975c50c4a6a908e854a58cb0283ba95ea0818a6fa"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2021.tif",
+      "size_bytes": 88392549,
+      "sha256": "97549fdc0beb354cda217698f4df0b89f927b10e241b110ca6b2eea046084ff2"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2022.tif",
+      "size_bytes": 86195913,
+      "sha256": "063e7e39d02bc849e43373e2addfc03e525bd4f2c4e7f4fac56d876237166504"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2023.tif",
+      "size_bytes": 87121904,
+      "sha256": "454db7593df93825c4bf1de822bd6fd7cccb31662d06a5eac42c8e1c60857d1c"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2024.tif",
+      "size_bytes": 86394466,
+      "sha256": "1d01a47b844ba4b874b66f8b8921bb5f8ae7c2d5c4f4190860336d8b05a255d4"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2025.tif",
+      "size_bytes": 87427902,
+      "sha256": "fac5e7386eb06a24e91bcf5333c44aa4f2472aeda1e1b5423a5644d42342a078"
+    },
+    {
+      "archive_path": "annual_composites_2019_2026/composite_corridor_s2_2026.tif",
+      "size_bytes": 85879675,
+      "sha256": "d8f7e4235274b7e38c77fd40bae449ca7e068d2abc13661c44488288426478a2"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2019_2020.tif",
+      "size_bytes": 145438,
+      "sha256": "018d062781dcd91047a7247964c59293e46dd4c0a2e49cf40df5134a7e830403"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2020_2021.tif",
+      "size_bytes": 145591,
+      "sha256": "7935d08ca81d5bb7e0534c8f9e09db4319f758114665dd9c0a3f8d2a93343be1"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2021_2022.tif",
+      "size_bytes": 152137,
+      "sha256": "e97db73c71f6cd27adec250b61ec6c7c0878b2f08473cbe4afd276287c94f25a"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2022_2023.tif",
+      "size_bytes": 155348,
+      "sha256": "5cc0a571b4775bafadc068d98199b97d869bd32844cf12c6e339f8fed7af169e"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2023_2024.tif",
+      "size_bytes": 142790,
+      "sha256": "a83b4ac24a4888cab0df41aa767315f9bd0fad7206c9528f2805617f9e547c4e"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2024_2025.tif",
+      "size_bytes": 147291,
+      "sha256": "2c22d7ba62525d1d105384739aff6c2eaef3ffcc9d2738429dc90bc7bfd4ecc8"
+    },
+    {
+      "archive_path": "pseudo_labels_2019_2026/change_2025_2026.tif",
+      "size_bytes": 176517,
+      "sha256": "b4280abf9184a575a4eca084da48f6b4101b3edf69c4cc67a16e2c69d71cff38"
+    }
+  ]
+}
