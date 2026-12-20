@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="458" viewBox="0 0 1040 458" role="img" aria-labelledby="title description">
+  <title id="title">V3 test F1 by model and class</title>
+  <desc id="description">Each bar runs from zero to 100 percent. The three columns give F1 for any change, erosion and deposition. SNUNet-CD 79.31%, 81.83%, 67.43%. FC-Siam-Diff 69.60%, 54.25%, 17.56%. ChangeFormer MIT-B0 67.03%, 70.12%, 51.19%. TinyCD-MS3 66.55%, 71.08%, 48.88%. BIT 63.79%, 67.81%, 46.19%. FC-EF 52.90%, 53.89%, 49.28%.</desc>
+  <rect x="0" y="0" width="1040" height="458" rx="0" fill="#ffffff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+  <rect x="0" y="0" width="1040" height="55" rx="0" fill="#f2f5f8"/>
+  <text x="22" y="36" font-size="22" font-weight="700" fill="#132d42" text-anchor="start">Model</text>
+  <rect x="0" y="55" width="1040" height="59" rx="0" fill="#e7f6f2"/>
+  <rect x="0" y="55" width="5" height="59" rx="0" fill="#087565"/>
+  <text x="383" y="36" font-size="22" font-weight="700" fill="#087565" text-anchor="middle">Change F1</text>
+  <text x="637" y="36" font-size="22" font-weight="700" fill="#b44326" text-anchor="middle">Erosion F1</text>
+  <text x="891" y="36" font-size="22" font-weight="700" fill="#245bb0" text-anchor="middle">Deposition F1</text>
+  <text x="22" y="92" font-size="22" font-weight="700" fill="#132d42" text-anchor="start">SNUNet-CD</text>
+  <rect x="0" y="113" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="78" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="78" width="97.5513" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="92" font-size="22" font-weight="700" fill="#132d42" text-anchor="end">79.31%</text>
+  <rect x="531" y="78" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="78" width="100.6509" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="92" font-size="22" font-weight="700" fill="#132d42" text-anchor="end">81.83%</text>
+  <rect x="785" y="78" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="78" width="82.9389" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="92" font-size="22" font-weight="700" fill="#132d42" text-anchor="end">67.43%</text>
+  <text x="22" y="151" font-size="22" font-weight="400" fill="#132d42" text-anchor="start">FC-Siam-Diff</text>
+  <rect x="0" y="172" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="137" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="137" width="85.608" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="151" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">69.60%</text>
+  <rect x="531" y="137" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="137" width="66.7275" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="151" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">54.25%</text>
+  <rect x="785" y="137" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="137" width="21.5988" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="151" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">17.56%</text>
+  <text x="22" y="210" font-size="22" font-weight="400" fill="#132d42" text-anchor="start">ChangeFormer MIT-B0</text>
+  <rect x="0" y="231" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="196" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="196" width="82.4469" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="210" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">67.03%</text>
+  <rect x="531" y="196" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="196" width="86.2476" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="210" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">70.12%</text>
+  <rect x="785" y="196" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="196" width="62.9637" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="210" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">51.19%</text>
+  <text x="22" y="269" font-size="22" font-weight="400" fill="#132d42" text-anchor="start">TinyCD-MS3</text>
+  <rect x="0" y="290" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="255" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="255" width="81.8565" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="269" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">66.55%</text>
+  <rect x="531" y="255" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="255" width="87.4284" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="269" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">71.08%</text>
+  <rect x="785" y="255" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="255" width="60.1224" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="269" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">48.88%</text>
+  <text x="22" y="328" font-size="22" font-weight="400" fill="#132d42" text-anchor="start">BIT</text>
+  <rect x="0" y="349" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="314" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="314" width="78.4617" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="328" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">63.79%</text>
+  <rect x="531" y="314" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="314" width="83.4063" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="328" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">67.81%</text>
+  <rect x="785" y="314" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="314" width="56.8137" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="328" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">46.19%</text>
+  <text x="22" y="387" font-size="22" font-weight="400" fill="#132d42" text-anchor="start">FC-EF</text>
+  <rect x="0" y="408" width="1040" height="1" rx="0" fill="#dce5ea"/>
+  <rect x="277" y="373" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="277" y="373" width="65.067" height="14" rx="3" fill="#087565"/>
+  <text x="489" y="387" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">52.90%</text>
+  <rect x="531" y="373" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="531" y="373" width="66.2847" height="14" rx="3" fill="#b44326"/>
+  <text x="743" y="387" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">53.89%</text>
+  <rect x="785" y="373" width="123" height="14" rx="3" fill="#dfe7ed"/>
+  <rect x="785" y="373" width="60.6144" height="14" rx="3" fill="#245bb0"/>
+  <text x="997" y="387" font-size="22" font-weight="400" fill="#132d42" text-anchor="end">49.28%</text>
+  <text x="22" y="442" font-size="19" font-weight="400" fill="#435c6e" text-anchor="start">V3 test set   /   268 patch pairs   ·   2024–2026</text>
+  <text x="1012" y="442" font-size="19" font-weight="400" fill="#435c6e" text-anchor="end">Bar scale  0–100%</text>
+</g>
+</svg>
